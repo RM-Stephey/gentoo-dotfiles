@@ -1,0 +1,35 @@
+# ── Ignore everything by default ──
+*
+
+# ── Whitelist ghostty config ──
+!.gitignore
+!README.md
+!ghostty/
+!ghostty/config
+!ghostty/shaders/
+!ghostty/shaders/**/*.glsl
+
+# ── Whitelist hyprland config ──
+!hypr/
+!hypr/hyprland.conf
+!hypr/hyprlock.conf
+!hypr/hypridle.conf
+!hypr/shaders/
+!hypr/shaders/**
+!hypr/scripts/
+!hypr/scripts/**
+
+# ── Exclude generated/binary/sensitive files ──
+hypr/vectors.db
+hypr/vectors.db-shm
+hypr/vectors.db-wal
+hypr/logs_llm/
+*.log
+*.db
+*.db-shm
+*.db-wal
+*.mp4
+*.bak.*
+__pycache__/
+*.pyc
+hypr/scripts/visor-tweaker/profiles/

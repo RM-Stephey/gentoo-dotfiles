@@ -1,0 +1,11 @@
+# Greetd tuigreet config — Metroid Prime 4 visor HUD theme
+# Copy to /etc/greetd/config.toml (requires root)
+#
+# Theme colors match hyprland: visor teal, artifact purple, scan green, deep space
+
+[terminal]
+vt = 1
+
+[default_session]
+command = "tuigreet --time --time-format '%Y-%m-%d %H:%M [SYS TIME]' --remember --remember-session --greeting '  ██████╗ ███████╗███╗   ██╗████████╗ ██████╗  ██████╗ \n ██╔════╝ ██╔════╝████╗  ██║╚══██╔══╝██╔═══██╗██╔═══██╗\n ██║  ███╗█████╗  ██╔██╗ ██║   ██║   ██║   ██║██║   ██║\n ██║   ██║██╔══╝  ██║╚██╗██║   ██║   ██║   ██║██║   ██║\n ╚██████╔╝███████╗██║ ╚████║   ██║   ╚██████╔╝╚██████╔╝\n  ╚═════╝ ╚══════╝╚═╝  ╚═══╝   ╚═╝    ╚═════╝  ╚═════╝ \n\n         [ VISOR HUD // b16br0th3r // GENTOO HARDENED ]' --asterisks --asterisks-char '▪▫◆◇' --window-padding 2 --container-padding 2 --prompt-padding 1 --width 90 --theme 'border=cyan;text=lightcyan;prompt=lightgreen;time=lightmagenta;greet=cyan;input=white;action=lightmagenta;button=lightyellow;container=black;title=lightmagenta'"
+user = "greetd"
