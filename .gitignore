@@ -19,6 +19,13 @@
 !hypr/scripts/
 !hypr/scripts/**
 
+# ── Whitelist neovim config ──
+!nvim/
+!nvim/init.lua
+!nvim/lazy-lock.json
+!nvim/lua/
+!nvim/lua/**
+
 # ── Exclude generated/binary/sensitive files ──
 hypr/vectors.db
 hypr/vectors.db-shm
